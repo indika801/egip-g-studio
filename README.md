@@ -1,0 +1,1 @@
+# egip-g-studio
